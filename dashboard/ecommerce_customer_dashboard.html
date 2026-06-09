@@ -1,0 +1,102 @@
+<!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>E-commerce Customer Analysis</title>
+      <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f6f8fb; color: #172033; }
+        header { background: #16324f; color: #fff; padding: 28px 36px; }
+        h1 { margin: 0; font-size: 26px; }
+        h2 { color: #16324f; border-bottom: 2px solid #d8e2ef; padding-bottom: 6px; }
+        main { padding: 28px 36px; max-width: 1120px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+        .card { background: #fff; border: 1px solid #dbe3ee; border-radius: 8px; padding: 16px; box-shadow: 0 1px 2px rgba(20,30,45,.06); }
+        .kpi { font-size: 24px; font-weight: 700; color: #1b5e7a; margin-top: 6px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; margin: 12px 0 22px; }
+        th, td { border: 1px solid #dbe3ee; padding: 9px 10px; text-align: left; font-size: 13px; }
+        th { background: #eaf1f8; color: #16324f; }
+        .barrow { display: grid; grid-template-columns: 170px 1fr 90px; gap: 10px; align-items: center; margin: 8px 0; }
+        .barwrap { background: #e5edf6; height: 16px; border-radius: 10px; overflow: hidden; }
+        .bar { height: 16px; background: #2d7a9a; }
+        .note { color: #4a5d73; }
+      </style>
+    </head>
+    <body>
+      <header><h1>E-commerce Customer Analysis</h1><p>Portfolio dashboard generated from project data</p></header>
+      <main>
+    <section class="grid">
+      <div class="card"><div>Total Revenue</div><div class="kpi">$284,501</div></div>
+      <div class="card"><div>Customers</div><div class="kpi">420</div></div>
+      <div class="card"><div>Orders</div><div class="kpi">950</div></div>
+      <div class="card"><div>Repeat Purchase Rate</div><div class="kpi">72.1%</div></div>
+    </section>
+    <h2>Revenue by Category</h2><div class="barrow"><div>Electronics</div><div class="barwrap"><div class="bar" style="width:100.0%"></div></div><div>$114,030</div></div>
+<div class="barrow"><div>Home</div><div class="barwrap"><div class="bar" style="width:51.1%"></div></div><div>$58,220</div></div>
+<div class="barrow"><div>Sports</div><div class="barwrap"><div class="bar" style="width:40.6%"></div></div><div>$46,319</div></div>
+<div class="barrow"><div>Fashion</div><div class="barwrap"><div class="bar" style="width:34.5%"></div></div><div>$39,345</div></div>
+<div class="barrow"><div>Beauty</div><div class="barwrap"><div class="bar" style="width:23.3%"></div></div><div>$26,586</div></div>
+    <h2>Top Customer Segments</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>customer_id</th>
+      <th>order_count</th>
+      <th>revenue</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CUST0414</td>
+      <td>6</td>
+      <td>2812.14</td>
+    </tr>
+    <tr>
+      <td>CUST0206</td>
+      <td>10</td>
+      <td>2784.99</td>
+    </tr>
+    <tr>
+      <td>CUST0257</td>
+      <td>6</td>
+      <td>2492.66</td>
+    </tr>
+    <tr>
+      <td>CUST0383</td>
+      <td>5</td>
+      <td>2448.08</td>
+    </tr>
+    <tr>
+      <td>CUST0079</td>
+      <td>5</td>
+      <td>2337.31</td>
+    </tr>
+    <tr>
+      <td>CUST0103</td>
+      <td>4</td>
+      <td>2289.88</td>
+    </tr>
+    <tr>
+      <td>CUST0339</td>
+      <td>6</td>
+      <td>2241.60</td>
+    </tr>
+    <tr>
+      <td>CUST0369</td>
+      <td>5</td>
+      <td>2180.46</td>
+    </tr>
+    <tr>
+      <td>CUST0182</td>
+      <td>5</td>
+      <td>2163.06</td>
+    </tr>
+    <tr>
+      <td>CUST0001</td>
+      <td>7</td>
+      <td>2110.55</td>
+    </tr>
+  </tbody>
+</table>
+    </main>
+    </body>
+    </html>
